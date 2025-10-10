@@ -1,53 +1,62 @@
-# Next.js & HeroUI Template
+# Tiresdash - Modern B2B & B2C Platform for Mobile Tires & Wheels
 
-This is a template for creating applications using Next.js 14 (app directory) and HeroUI (v2).
+Tiresdash is a cutting-edge platform for tire and wheel repair, installation, and purchase, designed to serve both B2B (fleet programs) and B2C (individual users). Users can book appointments, explore deals, read blogs, and receive vehicle-specific suggestions powered by Treadwell. The platform combines modern UI/UX design with robust functionality to deliver an exceptional user experience.
 
-[Try it on CodeSandbox](https://githubbox.com/heroui-inc/heroui/next-app-template)
+## Key Features
 
-## Technologies Used
+- **Appointment Booking System** - Schedule repair and installation services
+- **B2B & B2C Workflows** - Tailored experiences for fleet and regular users
+- **Modern UI/UX** - Theme switcher for personalized experience
+- **Deals & Promotions** - Exclusive offers and discounts
+- **Multi-Layer Filtering** - Quick and efficient product search
+- **Vehicle Profile Creation** - Get vehicle-specific recommendations
+- **Integrated Blog** - News, tips, and updates
 
-- [Next.js 14](https://nextjs.org/docs/getting-started)
-- [HeroUI v2](https://heroui.com/)
-- [Tailwind CSS](https://tailwindcss.com/)
-- [Tailwind Variants](https://tailwind-variants.org)
-- [TypeScript](https://www.typescriptlang.org/)
-- [Framer Motion](https://www.framer.com/motion/)
-- [next-themes](https://github.com/pacocoursey/next-themes)
+## Tech Stack
 
-## How to Use
+- **Frontend Framework:** Next.js
+- **Language:** TypeScript
+- **Backend:** Express.js
+- **Database:** MongoDB
 
-### Use the template with create-next-app
+## Getting Started
 
-To create a new project based on this template using `create-next-app`, run the following command:
+### Prerequisites
 
+- Node.js (v16 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository
 ```bash
-npx create-next-app -e https://github.com/heroui-inc/next-app-template
+git clone https://github.com/shshafin/tiresdash-client.git
 ```
 
-### Install dependencies
-
-You can use one of them `npm`, `yarn`, `pnpm`, `bun`, Example using `npm`:
+Navigate to the project directory
 
 ```bash
-npm install
+bashcd tiresdash-client
 ```
 
-### Run the development server
+Install dependencies
 
 ```bash
-npm run dev
+bashnpm install
 ```
 
-### Setup pnpm (optional)
-
-If you are using `pnpm`, you need to add the following code to your `.npmrc` file:
+Run the development server
 
 ```bash
-public-hoist-pattern[]=*@heroui/*
+bashnpm run dev
 ```
 
-After modifying the `.npmrc` file, you need to run `pnpm install` again to ensure that the dependencies are installed correctly.
+The application will be available at `http://localhost:3000`
+
+## Project Structure
+
+This is the client-side repository for the Tiresdash platform, built with Next.js and TypeScript.
 
 ## License
 
-Licensed under the [MIT license](https://github.com/heroui-inc/next-app-template/blob/main/LICENSE).
+All rights reserved.
