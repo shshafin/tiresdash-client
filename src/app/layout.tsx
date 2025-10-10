@@ -1,5 +1,5 @@
-import "@/src/styles/globals.css";
 import "keen-slider/keen-slider.min.css";
+import "@/src/styles/globals.css";
 import { Metadata, Viewport } from "next";
 import clsx from "clsx";
 import { siteConfig } from "@/src/config/site";
