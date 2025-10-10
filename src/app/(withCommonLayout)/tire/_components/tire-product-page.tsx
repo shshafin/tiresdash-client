@@ -2,7 +2,6 @@
 
 import { useGetTires } from "@/src/hooks/tire.hook";
 import { useState, useEffect, useRef, useMemo } from "react";
-import "keen-slider/keen-slider.min.css";
 import { BrandDropdown } from "./dropdowns/BrandDropdown";
 import LoadingTire from "./loading-tire";
 import ErrorLoadingTire from "./error-loading-tire";

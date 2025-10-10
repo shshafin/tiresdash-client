@@ -30,7 +30,6 @@ const UserProvider = ({ children }: { children: React.ReactNode }) => {
     setUser(user);
     setIsLoading(false);
   };
-  console.log(user, "user from user.provider");
 
   useEffect(() => {
     if (!user) {
