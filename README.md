@@ -1,62 +1,60 @@
-# Tiresdash - Modern B2B & B2C Platform for Mobile Tires & Wheels
+# TiresDash — Client
 
-Tiresdash is a cutting-edge platform for tire and wheel repair, installation, and purchase, designed to serve both B2B (fleet programs) and B2C (individual users). Users can book appointments, explore deals, read blogs, and receive vehicle-specific suggestions powered by Treadwell. The platform combines modern UI/UX design with robust functionality to deliver an exceptional user experience.
+Next.js frontend for TiresDash — a tire and wheel services platform covering appointment booking, catalog browsing, fleet-oriented flows, deals, and content surfaces. Built to work with the TiresDash API.
 
-## Key Features
+| | |
+| --- | --- |
+| **Live demo** | [tiresdash-client.vercel.app](https://tiresdash-client.vercel.app) |
+| **Case study** | [WordPress → Next.js migration](https://shafinsadnan.com/case-studies/tiresdash-wordpress-to-nextjs-migration) |
+| **API repo** | [tiresdash-app-server](https://github.com/shshafin/tiresdash-app-server) |
+| **Portfolio** | [shafinsadnan.com](https://shafinsadnan.com) |
 
-- **Appointment Booking System** - Schedule repair and installation services
-- **B2B & B2C Workflows** - Tailored experiences for fleet and regular users
-- **Modern UI/UX** - Theme switcher for personalized experience
-- **Deals & Promotions** - Exclusive offers and discounts
-- **Multi-Layer Filtering** - Quick and efficient product search
-- **Vehicle Profile Creation** - Get vehicle-specific recommendations
-- **Integrated Blog** - News, tips, and updates
+---
 
-## Tech Stack
+## What this repo is
 
-- **Frontend Framework:** Next.js
-- **Language:** TypeScript
-- **Backend:** Express.js
-- **Database:** MongoDB
+The custom client application for TiresDash after moving away from a WordPress-shaped delivery toward a Next.js product UI.
 
-## Getting Started
+It supports consumer browsing and booking-oriented flows plus fleet-facing paths, with payments wired through Stripe/PayPal client libraries. For delivery narrative and scope, use the case study — this README describes the codebase, not invented revenue metrics.
 
-### Prerequisites
+## What’s in the product UI
 
-- Node.js (v16 or higher)
-- npm or yarn
+- Appointment booking flows
+- Product / tire catalog browsing with filtering
+- Cart and checkout-oriented screens
+- Fleet and vehicle-profile related experiences
+- Deals and promotional surfaces
+- Blog / content sections
+- Theme-aware UI (HeroUI + Tailwind)
 
-### Installation
+## Tech stack
 
-1. Clone the repository
+- **Next.js** + **TypeScript**
+- **Tailwind CSS** + HeroUI
+- **TanStack Query** + Axios
+- Stripe and PayPal client SDKs
+- Framer Motion for interaction polish
+
+## Run locally
+
 ```bash
 git clone https://github.com/shshafin/tiresdash-client.git
+cd tiresdash-client
+npm install
+npm run dev
 ```
 
-Navigate to the project directory
+Open [http://localhost:3000](http://localhost:3000).
+
+Configure env against a running [tiresdash-app-server](https://github.com/shshafin/tiresdash-app-server). Keep secrets out of git.
 
 ```bash
-bashcd tiresdash-client
+npm run build
+npm start
 ```
 
-Install dependencies
+## Related proof
 
-```bash
-bashnpm install
-```
-
-Run the development server
-
-```bash
-bashnpm run dev
-```
-
-The application will be available at `http://localhost:3000`
-
-## Project Structure
-
-This is the client-side repository for the Tiresdash platform, built with Next.js and TypeScript.
-
-## License
-
-All rights reserved.
+- Case study: https://shafinsadnan.com/case-studies/tiresdash-wordpress-to-nextjs-migration
+- API server: https://github.com/shshafin/tiresdash-app-server
+- Live demo: https://tiresdash-client.vercel.app
